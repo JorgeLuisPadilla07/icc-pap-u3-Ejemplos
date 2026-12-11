@@ -1,8 +1,8 @@
 public class App {
     public static void main(String[] args) throws Exception {
         System.out.println("Inicio: "+ Thread.currentThread().getName());
-        //runEjemplo1();
-        //runEjemplo2();
+        runEjemplo1();
+        runEjemplo2();
         runEjemplo3();
     }
     /**
